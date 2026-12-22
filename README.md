@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Shreya Karrahe 👋
 
-<!--
-**shreyakarrahe11/shreyakarrahe11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineer | Python Developer | AI/ML & GenAI Enthusiast
 
-Here are some ideas to get you started:
+I enjoy building intelligent applications, scalable backend systems, and full-stack web solutions that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in Software Development, AI/ML, and Generative AI.
+- 🧠 Working with Python, Machine Learning, Deep Learning, and RAG.
+- ⚙️ Experienced in developing REST APIs and full-stack applications.
+- 🚀 Building practical projects using modern technologies.
+- 🏆 Smart India Hackathon 2024 – Runner-Up.
+- 🌱 Continuously learning and improving my development skills.
+
+### Technical Skills
+
+**Languages:** Python, Java, SQL, JavaScript
+
+**Frontend:** HTML, CSS, React
+
+**Backend:** FastAPI, Flask, Django, REST APIs
+
+**AI/ML:** Machine Learning, Deep Learning, NLP, XGBoost, RAG, LLMs, Prompt Engineering
+
+**Databases:** PostgreSQL, Supabase
+
+**Tools:** Git, GitHub, Docker
+
+### Featured Projects
+
+| Project | Description |
+|---|---|
+| NeuroMind | Explainable multimodal AI-based dementia risk assessment |
+| BrandLens | AI-powered brand compliance and website auditing |
+| LearnPath-AI | AI-powered learning platform |
+| FundMatch | Mutual fund recommendation platform |
+| Bookstore REST API | Backend application using REST APIs |
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/shreya-karrahe-636084277/
+- GitHub: https://github.com/shreyakarrahe11
+- Portfolio: https://shreya-karrahe-09.ai.studio
+
+📩 Open to Software Development and AI/ML opportunities.
